@@ -24,9 +24,23 @@ div{
 
 <body>
   <div>
+    
     <input type="number" id="ug" placeholder="result" readonly=""><br>
     <input type="number" id="u" placeholder="guess any number between 0 and 20"><br>
     <button id="sg" >CLICK</button>
+    <p id='p'></p>
   </div>
+
+  <script>
+    document.getElementById('sg').o'clock = function(){
+      let usg = document.getElementById('u').value ;
+    const cog = Math.floor(Math.random()*10);
+   let p = document.getElementById('p');
+    if(usg == cog ){
+      p.innerHtml = Correct ;
+    }
+    
+    }
+  </script>
 </body>
 </html>
